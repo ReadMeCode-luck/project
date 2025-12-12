@@ -3,7 +3,7 @@
     "id": 1,
     "title": "The Matrix",
     "year": 1999,
-    "watched": false
+    "watched": true
   },
   {
     "id": 2,
@@ -27,6 +27,12 @@
     "id": 5,
     "title": "The Dark Knight",
     "year": 2008,
+    "watched": false
+  },
+  {
+    "id": 6,
+    "title": "Вова",
+    "year": 2025,
     "watched": false
   }
 ]
