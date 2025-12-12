@@ -59,7 +59,7 @@ def main():
 
         elif choice == "4":
             try:
-                year = int(input("Год: ").strip())
+                year = int(input("Год фильма: ").strip())
                 found = find_by_year(movies, year)
                 if found:
                     print(f"Фильмы за {year}:")
